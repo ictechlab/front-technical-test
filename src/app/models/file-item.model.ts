@@ -1,0 +1,21 @@
+export interface FileItem {
+  id: string;
+  parentId: string | null;
+  name: string;
+  folder: boolean;
+  creation: string;
+  modification: string;
+  filePath?: string;
+  mimeType?: string;
+  size?: number;
+}
+
+export interface ItemsResponse {
+  items: FileItem[];
+}
+
+export interface ErrorResponse {
+  code: string;
+  desc: string;
+}
+
