@@ -1,11 +1,14 @@
+@import 'bootstrap/dist/css/bootstrap.css';
+@import 'bootstrap-icons/font/bootstrap-icons.css';
+
 html,
 body {
 	height: 100%;
 }
 
 body {
-	display: flex;
-	align-items: center;
-	justify-content: center;
-	font-size: 30px;
+	margin: 0;
+	font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+	background-color: #f8f9fa;
+	color: #212529;
 }
